@@ -1,0 +1,30 @@
+{
+  "name": "safetrack-incident-manager",
+  "version": "1.0.0",
+  "description": "SafeTrack Incident Manager - COMP229 Project Part 1 backend (solo project)",
+  "main": "server.js",
+  "scripts": {
+  "start": "node server.js",
+  "dev": "node server.js"
+},
+  "keywords": [
+    "express",
+    "mongodb",
+    "incident-management",
+    "comp229"
+  ],
+  "author": "Mohcine Behate",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.7.0",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
